@@ -38,7 +38,8 @@ http://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 
 #### **Symfony2 Architecture**
 * Standard edition of Symfony2  
-http://symfony.com/distributions
+https://github.com/unomateo/symfony-certification-guide/wiki/Standard-edition-of-Symfony2
+
 * Components  
 http://symfony.com/doc/2.3/components/index.html
 * Bundles  
