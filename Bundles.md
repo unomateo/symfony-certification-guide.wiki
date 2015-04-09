@@ -1,3 +1,5 @@
+A bundle is a directory that has a well-defined structure and can host anything from classes to controllers and web resources.
+
 http://symfony.com/doc/2.3/cookbook/bundles/best_practices.html
 http://symfony.com/doc/2.3/quick_tour/the_architecture.html#understanding-the-bundle-system
 
@@ -38,3 +40,8 @@ you can append --help to any command.
 
 10. where are core Symfony files stored along with other 3rd party code?
 In general, vendor are the dependencies of your project (aka third party libraries). It's the same meaning in Symfony2. **Do not edit files in vendor - composer manages all vendor packages** 
+
+11. what is a bridge?
+A bridge is a set of classes that aims at extending a library into Symfony2. A bridge is part of the core. You can find a bridge for the third libraries that could be in the core (Twig, Doctrine, Propel, Monolog, etc.). If you don't want to use Doctrine as ORM, then you don't care about the EntityType. That's why this class is in the bridge.
+
+To sum up, a bridge extends some components and a bundle adds features to the application.
