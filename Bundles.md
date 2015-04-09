@@ -1,6 +1,7 @@
 ## Questions
 
 1. How do you clear the app cache in production?
+
 `php app/console cache:clear --env=prod`
 
 2. Do you have to clear the cache in development?
@@ -25,7 +26,9 @@ Example: UserBundle:Default:index
 
 8. How do you find command usage for the console
 you can append --help to any command.
+
 `php app/console router:debug --help`
 
 9. how do you discover available console commands?
+
 `php app/console`
