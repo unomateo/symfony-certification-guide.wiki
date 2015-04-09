@@ -9,3 +9,7 @@ the configuration loader will then use the environment to load the proper config
 
 2. Can you set debugging in the production environment?
 Yes, the AppKernel constructor takes 2 arguments. The first is the environment and the second is the debug variable (true or false).
+
+3. how do you define the environment from command line?
+
+`php app/console command_name --env=test --no-debug`
