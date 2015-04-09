@@ -41,7 +41,8 @@ http://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 https://github.com/unomateo/symfony-certification-guide/wiki/Standard-edition-of-Symfony2
 
 * Components  
-http://symfony.com/doc/2.3/components/index.html
+https://github.com/unomateo/symfony-certification-guide/wiki/Components
+
 * Bundles  
 http://symfony.com/doc/2.3/cookbook/bundles/best_practices.html
 http://symfony.com/doc/2.3/quick_tour/the_architecture.html#understanding-the-bundle-system
