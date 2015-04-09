@@ -1,3 +1,6 @@
+http://symfony.com/doc/2.3/cookbook/bundles/best_practices.html
+http://symfony.com/doc/2.3/quick_tour/the_architecture.html#understanding-the-bundle-system
+
 ## Questions
 
 1. How do you clear the app cache in production?
