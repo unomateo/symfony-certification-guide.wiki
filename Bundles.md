@@ -35,3 +35,6 @@ you can append --help to any command.
 9. how do you discover available console commands?
 
 `php app/console`
+
+10. where are core Symfony files stored along with other 3rd party code?
+In general, vendor are the dependencies of your project (aka third party libraries). It's the same meaning in Symfony2. **Do not edit files in vendor - composer manages all vendor packages** 
